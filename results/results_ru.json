@@ -1,0 +1,49 @@
+{
+  "experiments": [
+    {
+      "id": "R0",
+      "name": "No correction (raw noisy OCR text)",
+      "wer": 0.4781,
+      "cer": 0.1189,
+      "wer_light": 0.2209,
+      "cer_light": 0.0443,
+      "infer_ms_per_line": 0.0
+    },
+    {
+      "id": "R2",
+      "name": "BiGRU + attention seq2seq, Russian (model only)",
+      "wer": 0.133,
+      "cer": 0.03,
+      "wer_light": 0.0585,
+      "cer_light": 0.012,
+      "infer_ms_per_line": 0.75
+    },
+    {
+      "id": "R2+G",
+      "name": "R2 + rule-based guard (as used in the bot)",
+      "wer": 0.1422,
+      "cer": 0.0318,
+      "wer_light": 0.0676,
+      "cer_light": 0.013,
+      "infer_ms_per_line": 0.46
+    }
+  ],
+  "best": "R2",
+  "dataset": {
+    "source": "public-domain Russian classics from lib.ru: 94 works of A. P. Chekhov (lib.ru)",
+    "test": "held-out book lermontov_geroi.txt (different author)",
+    "train": 66432,
+    "val": 1355,
+    "test_size": 3000,
+    "noise": "Cyrillic OCR confusions (и/н/п, ш/щ, б/6, з/3, Latin look-alikes, ы->ьі, lost й/ё), deletions, specks, merged/split words, case errors; light 1-4%, mixed 2-12% per char"
+  },
+  "training": {
+    "steps": 20000,
+    "batch": 256,
+    "optimizer": "AdamW lr=0.001 warmup=500 cosine, wd=0.01, label_smoothing=0.05",
+    "hardware": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "train_time_s": 2836,
+    "params": 5494311,
+    "best_val_cer": 0.027707652195505524
+  }
+}

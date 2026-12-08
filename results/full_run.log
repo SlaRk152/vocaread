@@ -1,0 +1,578 @@
+﻿>> scripts/train.py --exp E2 --steps 12000 --batch 256
+E2: BiGRU + attention seq2seq | 5.45M params | device=cuda
+step    100 loss 3.0052 lr 2.02e-04 9s
+step    200 loss 1.2140 lr 4.02e-04 16s
+step    300 loss 0.7163 lr 6.01e-04 23s
+step    400 loss 0.6685 lr 8.00e-04 30s
+step    500 loss 0.6244 lr 9.96e-04 36s
+step    600 loss 0.6054 lr 9.94e-04 43s
+step    700 loss 0.5972 lr 9.92e-04 50s
+step    800 loss 0.5969 lr 9.89e-04 56s
+step    900 loss 0.5844 lr 9.86e-04 63s
+step   1000 loss 0.5638 lr 9.83e-04 70s
+  [val] step 1000 WER 0.1763 CER 0.0517
+step   1100 loss 0.5725 lr 9.79e-04 77s
+step   1200 loss 0.5607 lr 9.76e-04 84s
+step   1300 loss 0.5678 lr 9.71e-04 90s
+step   1400 loss 0.5667 lr 9.67e-04 97s
+step   1500 loss 0.5476 lr 9.62e-04 104s
+step   1600 loss 0.5451 lr 9.57e-04 111s
+step   1700 loss 0.5354 lr 9.51e-04 118s
+step   1800 loss 0.5393 lr 9.46e-04 126s
+step   1900 loss 0.5435 lr 9.39e-04 133s
+step   2000 loss 0.5393 lr 9.33e-04 139s
+  [val] step 2000 WER 0.1445 CER 0.0451
+step   2100 loss 0.5322 lr 9.26e-04 146s
+step   2200 loss 0.5356 lr 9.19e-04 153s
+step   2300 loss 0.5350 lr 9.12e-04 160s
+step   2400 loss 0.5392 lr 9.05e-04 167s
+step   2500 loss 0.5380 lr 8.97e-04 173s
+step   2600 loss 0.5367 lr 8.89e-04 180s
+step   2700 loss 0.5353 lr 8.80e-04 186s
+step   2800 loss 0.5268 lr 8.72e-04 193s
+step   2900 loss 0.5230 lr 8.63e-04 199s
+step   3000 loss 0.5252 lr 8.54e-04 206s
+  [val] step 3000 WER 0.1244 CER 0.0373
+step   3100 loss 0.5374 lr 8.44e-04 213s
+step   3200 loss 0.5242 lr 8.35e-04 220s
+step   3300 loss 0.5253 lr 8.25e-04 226s
+step   3400 loss 0.5249 lr 8.15e-04 233s
+step   3500 loss 0.5253 lr 8.04e-04 240s
+step   3600 loss 0.5304 lr 7.94e-04 247s
+step   3700 loss 0.5329 lr 7.83e-04 254s
+step   3800 loss 0.5217 lr 7.72e-04 260s
+step   3900 loss 0.5243 lr 7.61e-04 267s
+step   4000 loss 0.5220 lr 7.50e-04 274s
+  [val] step 4000 WER 0.1272 CER 0.0410
+step   4100 loss 0.5336 lr 7.39e-04 282s
+step   4200 loss 0.5173 lr 7.27e-04 289s
+step   4300 loss 0.5303 lr 7.15e-04 296s
+step   4400 loss 0.5119 lr 7.03e-04 303s
+step   4500 loss 0.5107 lr 6.91e-04 309s
+step   4600 loss 0.5247 lr 6.79e-04 319s
+step   4700 loss 0.5102 lr 6.67e-04 330s
+step   4800 loss 0.5256 lr 6.55e-04 338s
+step   4900 loss 0.5085 lr 6.42e-04 350s
+step   5000 loss 0.5164 lr 6.29e-04 362s
+  [val] step 5000 WER 0.1186 CER 0.0389
+step   5100 loss 0.5100 lr 6.17e-04 376s
+step   5200 loss 0.5234 lr 6.04e-04 388s
+step   5300 loss 0.5177 lr 5.91e-04 400s
+step   5400 loss 0.5074 lr 5.78e-04 410s
+step   5500 loss 0.5183 lr 5.65e-04 423s
+step   5600 loss 0.5090 lr 5.52e-04 435s
+step   5700 loss 0.5120 lr 5.39e-04 447s
+step   5800 loss 0.5081 lr 5.26e-04 459s
+step   5900 loss 0.5106 lr 5.13e-04 471s
+step   6000 loss 0.4998 lr 5.00e-04 483s
+  [val] step 6000 WER 0.1094 CER 0.0341
+step   6100 loss 0.5011 lr 4.87e-04 497s
+step   6200 loss 0.5126 lr 4.74e-04 509s
+step   6300 loss 0.5117 lr 4.61e-04 522s
+step   6400 loss 0.5106 lr 4.48e-04 534s
+step   6500 loss 0.5103 lr 4.35e-04 543s
+step   6600 loss 0.5046 lr 4.22e-04 550s
+step   6700 loss 0.5089 lr 4.09e-04 557s
+step   6800 loss 0.5021 lr 3.96e-04 564s
+step   6900 loss 0.5136 lr 3.83e-04 571s
+step   7000 loss 0.5057 lr 3.71e-04 578s
+  [val] step 7000 WER 0.1003 CER 0.0300
+step   7100 loss 0.5031 lr 3.58e-04 585s
+step   7200 loss 0.5044 lr 3.45e-04 592s
+step   7300 loss 0.5054 lr 3.33e-04 599s
+step   7400 loss 0.5058 lr 3.21e-04 606s
+step   7500 loss 0.5029 lr 3.09e-04 613s
+step   7600 loss 0.5011 lr 2.97e-04 620s
+step   7700 loss 0.5079 lr 2.85e-04 628s
+step   7800 loss 0.4949 lr 2.73e-04 635s
+step   7900 loss 0.4940 lr 2.61e-04 642s
+step   8000 loss 0.5017 lr 2.50e-04 649s
+  [val] step 8000 WER 0.0984 CER 0.0291
+step   8100 loss 0.5002 lr 2.39e-04 657s
+step   8200 loss 0.4952 lr 2.28e-04 664s
+step   8300 loss 0.4996 lr 2.17e-04 671s
+step   8400 loss 0.4961 lr 2.06e-04 678s
+step   8500 loss 0.4903 lr 1.96e-04 685s
+step   8600 loss 0.5043 lr 1.85e-04 692s
+step   8700 loss 0.4950 lr 1.75e-04 699s
+step   8800 loss 0.4960 lr 1.65e-04 706s
+step   8900 loss 0.4942 lr 1.56e-04 713s
+step   9000 loss 0.4947 lr 1.46e-04 720s
+  [val] step 9000 WER 0.0940 CER 0.0264
+step   9100 loss 0.4970 lr 1.37e-04 729s
+step   9200 loss 0.4995 lr 1.28e-04 736s
+step   9300 loss 0.4862 lr 1.20e-04 743s
+step   9400 loss 0.5015 lr 1.11e-04 750s
+step   9500 loss 0.5056 lr 1.03e-04 757s
+step   9600 loss 0.4957 lr 9.55e-05 764s
+step   9700 loss 0.4928 lr 8.79e-05 776s
+step   9800 loss 0.4956 lr 8.07e-05 788s
+step   9900 loss 0.4984 lr 7.37e-05 801s
+step  10000 loss 0.4873 lr 6.70e-05 813s
+  [val] step 10000 WER 0.0915 CER 0.0261
+step  10100 loss 0.4908 lr 6.06e-05 824s
+step  10200 loss 0.4880 lr 5.45e-05 831s
+step  10300 loss 0.4953 lr 4.87e-05 838s
+step  10400 loss 0.4853 lr 4.32e-05 844s
+step  10500 loss 0.4957 lr 3.81e-05 851s
+step  10600 loss 0.4908 lr 3.32e-05 858s
+step  10700 loss 0.4875 lr 2.87e-05 864s
+step  10800 loss 0.4879 lr 2.45e-05 871s
+step  10900 loss 0.4994 lr 2.06e-05 878s
+step  11000 loss 0.4930 lr 1.70e-05 885s
+  [val] step 11000 WER 0.0918 CER 0.0257
+step  11100 loss 0.4929 lr 1.38e-05 893s
+step  11200 loss 0.4909 lr 1.09e-05 900s
+step  11300 loss 0.4966 lr 8.37e-06 907s
+step  11400 loss 0.4994 lr 6.16e-06 914s
+step  11500 loss 0.4975 lr 4.28e-06 921s
+step  11600 loss 0.4894 lr 2.74e-06 928s
+step  11700 loss 0.4908 lr 1.54e-06 935s
+step  11800 loss 0.4917 lr 6.85e-07 942s
+step  11900 loss 0.4898 lr 1.71e-07 949s
+step  12000 loss 0.4973 lr 0.00e+00 956s
+  [val] step 12000 WER 0.0914 CER 0.0259
+saved models/E2.pt (best val CER 0.0257)
+>> scripts/train.py --exp E3 --steps 12000 --batch 256
+.\.venv\Scripts\python.exe : C:\Users\slava\VocaRead\.venv\Lib\site-packages\torch\nn\modules\transformer.py:144: UserW
+arning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+At line:1 char:361
++ ... NG="utf-8"; .\.venv\Scripts\python.exe scripts/run_all.py *> results\ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\slava\..._first was True:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  self.encoder = TransformerEncoder(
+E3: Transformer, light-noise data | 5.61M params | device=cuda
+step    100 loss 3.1873 lr 1.01e-04 12s
+step    200 loss 2.7548 lr 2.01e-04 20s
+step    300 loss 2.6529 lr 3.01e-04 27s
+step    400 loss 2.5411 lr 4.00e-04 34s
+step    500 loss 2.4772 lr 4.98e-04 41s
+step    600 loss 2.4129 lr 4.97e-04 48s
+step    700 loss 2.3325 lr 4.96e-04 55s
+step    800 loss 2.2510 lr 4.95e-04 63s
+step    900 loss 2.1640 lr 4.93e-04 70s
+step   1000 loss 1.9705 lr 4.91e-04 77s
+  [val] step 1000 WER 1.1296 CER 0.6598
+step   1100 loss 1.8305 lr 4.90e-04 90s
+step   1200 loss 1.7753 lr 4.88e-04 97s
+step   1300 loss 1.7081 lr 4.86e-04 105s
+step   1400 loss 1.6087 lr 4.83e-04 112s
+step   1500 loss 1.5067 lr 4.81e-04 120s
+step   1600 loss 1.4573 lr 4.78e-04 127s
+step   1700 loss 1.4001 lr 4.76e-04 134s
+step   1800 loss 1.3728 lr 4.73e-04 141s
+step   1900 loss 1.3367 lr 4.70e-04 148s
+step   2000 loss 1.2978 lr 4.67e-04 156s
+  [val] step 2000 WER 0.8280 CER 0.4355
+step   2100 loss 1.2415 lr 4.63e-04 167s
+step   2200 loss 1.1875 lr 4.60e-04 174s
+step   2300 loss 1.1939 lr 4.56e-04 182s
+step   2400 loss 1.1649 lr 4.52e-04 189s
+step   2500 loss 1.1429 lr 4.48e-04 196s
+step   2600 loss 1.0882 lr 4.44e-04 204s
+step   2700 loss 1.0734 lr 4.40e-04 211s
+step   2800 loss 1.0362 lr 4.36e-04 218s
+step   2900 loss 1.0405 lr 4.31e-04 225s
+step   3000 loss 0.9783 lr 4.27e-04 232s
+  [val] step 3000 WER 0.6519 CER 0.2958
+step   3100 loss 0.9420 lr 4.22e-04 243s
+step   3200 loss 0.9242 lr 4.17e-04 251s
+step   3300 loss 0.9184 lr 4.12e-04 258s
+step   3400 loss 0.9489 lr 4.07e-04 265s
+step   3500 loss 0.9036 lr 4.02e-04 273s
+step   3600 loss 0.9041 lr 3.97e-04 280s
+step   3700 loss 0.8778 lr 3.92e-04 287s
+step   3800 loss 0.8508 lr 3.86e-04 295s
+step   3900 loss 0.8616 lr 3.81e-04 302s
+step   4000 loss 0.8423 lr 3.75e-04 309s
+  [val] step 4000 WER 0.5272 CER 0.2094
+step   4100 loss 0.8173 lr 3.69e-04 320s
+step   4200 loss 0.8163 lr 3.63e-04 328s
+step   4300 loss 0.7932 lr 3.58e-04 335s
+step   4400 loss 0.8185 lr 3.52e-04 342s
+step   4500 loss 0.8210 lr 3.46e-04 350s
+step   4600 loss 0.8145 lr 3.40e-04 357s
+step   4700 loss 0.7865 lr 3.33e-04 364s
+step   4800 loss 0.7641 lr 3.27e-04 372s
+step   4900 loss 0.7538 lr 3.21e-04 379s
+step   5000 loss 0.7505 lr 3.15e-04 387s
+  [val] step 5000 WER 0.4608 CER 0.1673
+step   5100 loss 0.7448 lr 3.08e-04 398s
+step   5200 loss 0.7407 lr 3.02e-04 405s
+step   5300 loss 0.7232 lr 2.96e-04 413s
+step   5400 loss 0.7324 lr 2.89e-04 420s
+step   5500 loss 0.7247 lr 2.83e-04 427s
+step   5600 loss 0.7200 lr 2.76e-04 435s
+step   5700 loss 0.6958 lr 2.70e-04 442s
+step   5800 loss 0.6965 lr 2.63e-04 449s
+step   5900 loss 0.6964 lr 2.57e-04 457s
+step   6000 loss 0.6875 lr 2.50e-04 464s
+  [val] step 6000 WER 0.4068 CER 0.1408
+step   6100 loss 0.6788 lr 2.43e-04 474s
+step   6200 loss 0.6883 lr 2.37e-04 482s
+step   6300 loss 0.6731 lr 2.30e-04 489s
+step   6400 loss 0.6871 lr 2.24e-04 496s
+step   6500 loss 0.6586 lr 2.17e-04 504s
+step   6600 loss 0.6506 lr 2.11e-04 511s
+step   6700 loss 0.6751 lr 2.04e-04 518s
+step   6800 loss 0.6615 lr 1.98e-04 526s
+step   6900 loss 0.6572 lr 1.92e-04 533s
+step   7000 loss 0.6585 lr 1.85e-04 540s
+  [val] step 7000 WER 0.3747 CER 0.1220
+step   7100 loss 0.6414 lr 1.79e-04 552s
+step   7200 loss 0.6527 lr 1.73e-04 560s
+step   7300 loss 0.6451 lr 1.67e-04 567s
+step   7400 loss 0.6482 lr 1.60e-04 575s
+step   7500 loss 0.6413 lr 1.54e-04 582s
+step   7600 loss 0.6378 lr 1.48e-04 589s
+step   7700 loss 0.6374 lr 1.42e-04 596s
+step   7800 loss 0.6453 lr 1.37e-04 604s
+step   7900 loss 0.6193 lr 1.31e-04 611s
+step   8000 loss 0.6284 lr 1.25e-04 618s
+  [val] step 8000 WER 0.3467 CER 0.1095
+step   8100 loss 0.6411 lr 1.19e-04 630s
+step   8200 loss 0.6235 lr 1.14e-04 637s
+step   8300 loss 0.6334 lr 1.08e-04 645s
+step   8400 loss 0.6107 lr 1.03e-04 652s
+step   8500 loss 0.6346 lr 9.78e-05 659s
+step   8600 loss 0.6365 lr 9.27e-05 667s
+step   8700 loss 0.6370 lr 8.76e-05 674s
+step   8800 loss 0.6114 lr 8.27e-05 681s
+step   8900 loss 0.6228 lr 7.79e-05 688s
+step   9000 loss 0.6159 lr 7.32e-05 696s
+  [val] step 9000 WER 0.3343 CER 0.1018
+step   9100 loss 0.6139 lr 6.87e-05 707s
+step   9200 loss 0.6053 lr 6.42e-05 715s
+step   9300 loss 0.6182 lr 5.99e-05 722s
+step   9400 loss 0.6047 lr 5.57e-05 729s
+step   9500 loss 0.6077 lr 5.17e-05 737s
+step   9600 loss 0.6145 lr 4.77e-05 744s
+step   9700 loss 0.6117 lr 4.40e-05 751s
+step   9800 loss 0.6000 lr 4.03e-05 759s
+step   9900 loss 0.6097 lr 3.68e-05 766s
+step  10000 loss 0.6092 lr 3.35e-05 773s
+  [val] step 10000 WER 0.3288 CER 0.0995
+step  10100 loss 0.5888 lr 3.03e-05 784s
+step  10200 loss 0.5882 lr 2.72e-05 792s
+step  10300 loss 0.6037 lr 2.44e-05 799s
+step  10400 loss 0.5963 lr 2.16e-05 806s
+step  10500 loss 0.5926 lr 1.90e-05 814s
+step  10600 loss 0.5978 lr 1.66e-05 821s
+step  10700 loss 0.5883 lr 1.43e-05 828s
+step  10800 loss 0.6008 lr 1.22e-05 835s
+step  10900 loss 0.6189 lr 1.03e-05 843s
+step  11000 loss 0.6028 lr 8.52e-06 850s
+  [val] step 11000 WER 0.3231 CER 0.0963
+step  11100 loss 0.6052 lr 6.91e-06 862s
+step  11200 loss 0.6118 lr 5.46e-06 869s
+step  11300 loss 0.6082 lr 4.19e-06 876s
+step  11400 loss 0.5946 lr 3.08e-06 883s
+step  11500 loss 0.6053 lr 2.14e-06 891s
+step  11600 loss 0.5910 lr 1.37e-06 898s
+step  11700 loss 0.5933 lr 7.71e-07 905s
+step  11800 loss 0.6007 lr 3.43e-07 913s
+step  11900 loss 0.6053 lr 8.57e-08 920s
+step  12000 loss 0.5975 lr 0.00e+00 927s
+  [val] step 12000 WER 0.3216 CER 0.0959
+saved models/E3.pt (best val CER 0.0959)
+>> scripts/train.py --exp E4 --steps 12000 --batch 256
+C:\Users\slava\VocaRead\.venv\Lib\site-packages\torch\nn\modules\transformer.py:144: UserWarning: enable_nested_tensor 
+is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = TransformerEncoder(
+E4: Transformer, mixed-noise data | 5.61M params | device=cuda
+step    100 loss 3.1718 lr 1.01e-04 9s
+step    200 loss 2.7786 lr 2.01e-04 16s
+step    300 loss 2.6433 lr 3.01e-04 24s
+step    400 loss 2.5686 lr 4.00e-04 31s
+step    500 loss 2.4799 lr 4.98e-04 38s
+step    600 loss 2.3974 lr 4.97e-04 46s
+step    700 loss 2.3500 lr 4.96e-04 53s
+step    800 loss 2.2684 lr 4.95e-04 60s
+step    900 loss 2.1343 lr 4.93e-04 68s
+step   1000 loss 1.9813 lr 4.91e-04 75s
+  [val] step 1000 WER 1.0797 CER 0.6465
+step   1100 loss 1.8906 lr 4.90e-04 87s
+step   1200 loss 1.8219 lr 4.88e-04 95s
+step   1300 loss 1.7463 lr 4.86e-04 102s
+step   1400 loss 1.7077 lr 4.83e-04 109s
+step   1500 loss 1.6153 lr 4.81e-04 117s
+step   1600 loss 1.5545 lr 4.78e-04 124s
+step   1700 loss 1.4802 lr 4.76e-04 131s
+step   1800 loss 1.4893 lr 4.73e-04 139s
+step   1900 loss 1.4256 lr 4.70e-04 146s
+step   2000 loss 1.3959 lr 4.67e-04 154s
+  [val] step 2000 WER 0.8519 CER 0.4224
+step   2100 loss 1.3640 lr 4.63e-04 165s
+step   2200 loss 1.3023 lr 4.60e-04 172s
+step   2300 loss 1.3090 lr 4.56e-04 179s
+step   2400 loss 1.2814 lr 4.52e-04 187s
+step   2500 loss 1.2550 lr 4.48e-04 194s
+step   2600 loss 1.1991 lr 4.44e-04 202s
+step   2700 loss 1.2105 lr 4.40e-04 209s
+step   2800 loss 1.1768 lr 4.36e-04 216s
+step   2900 loss 1.1653 lr 4.31e-04 224s
+step   3000 loss 1.1356 lr 4.27e-04 231s
+  [val] step 3000 WER 0.6672 CER 0.2963
+step   3100 loss 1.1353 lr 4.22e-04 242s
+step   3200 loss 1.0749 lr 4.17e-04 249s
+step   3300 loss 1.0717 lr 4.12e-04 257s
+step   3400 loss 1.0660 lr 4.07e-04 264s
+step   3500 loss 1.0462 lr 4.02e-04 271s
+step   3600 loss 1.0463 lr 3.97e-04 279s
+step   3700 loss 1.0304 lr 3.92e-04 286s
+step   3800 loss 0.9939 lr 3.86e-04 294s
+step   3900 loss 0.9900 lr 3.81e-04 301s
+step   4000 loss 0.9916 lr 3.75e-04 308s
+  [val] step 4000 WER 0.5216 CER 0.2086
+step   4100 loss 0.9874 lr 3.69e-04 319s
+step   4200 loss 0.9506 lr 3.63e-04 327s
+step   4300 loss 0.9679 lr 3.58e-04 334s
+step   4400 loss 0.9118 lr 3.52e-04 341s
+step   4500 loss 0.9280 lr 3.46e-04 349s
+step   4600 loss 0.9151 lr 3.40e-04 356s
+step   4700 loss 0.8927 lr 3.33e-04 363s
+step   4800 loss 0.8928 lr 3.27e-04 371s
+step   4900 loss 0.8862 lr 3.21e-04 378s
+step   5000 loss 0.8753 lr 3.15e-04 386s
+  [val] step 5000 WER 0.4152 CER 0.1491
+step   5100 loss 0.8726 lr 3.08e-04 397s
+step   5200 loss 0.8623 lr 3.02e-04 404s
+step   5300 loss 0.8450 lr 2.96e-04 411s
+step   5400 loss 0.8600 lr 2.89e-04 419s
+step   5500 loss 0.8442 lr 2.83e-04 426s
+step   5600 loss 0.8303 lr 2.76e-04 433s
+step   5700 loss 0.8384 lr 2.70e-04 441s
+step   5800 loss 0.8066 lr 2.63e-04 448s
+step   5900 loss 0.8152 lr 2.57e-04 455s
+step   6000 loss 0.7922 lr 2.50e-04 463s
+  [val] step 6000 WER 0.3664 CER 0.1262
+step   6100 loss 0.8024 lr 2.43e-04 475s
+step   6200 loss 0.8087 lr 2.37e-04 482s
+step   6300 loss 0.7927 lr 2.30e-04 490s
+step   6400 loss 0.8027 lr 2.24e-04 497s
+step   6500 loss 0.7966 lr 2.17e-04 505s
+step   6600 loss 0.7791 lr 2.11e-04 512s
+step   6700 loss 0.7912 lr 2.04e-04 520s
+step   6800 loss 0.7800 lr 1.98e-04 528s
+step   6900 loss 0.7793 lr 1.92e-04 535s
+step   7000 loss 0.7675 lr 1.85e-04 543s
+  [val] step 7000 WER 0.3212 CER 0.1053
+step   7100 loss 0.7713 lr 1.79e-04 555s
+step   7200 loss 0.7641 lr 1.73e-04 562s
+step   7300 loss 0.7726 lr 1.67e-04 569s
+step   7400 loss 0.7610 lr 1.60e-04 576s
+step   7500 loss 0.7458 lr 1.54e-04 584s
+step   7600 loss 0.7551 lr 1.48e-04 591s
+step   7700 loss 0.7616 lr 1.42e-04 598s
+step   7800 loss 0.7518 lr 1.37e-04 605s
+step   7900 loss 0.7301 lr 1.31e-04 613s
+step   8000 loss 0.7495 lr 1.25e-04 620s
+  [val] step 8000 WER 0.3088 CER 0.0993
+step   8100 loss 0.7596 lr 1.19e-04 632s
+step   8200 loss 0.7341 lr 1.14e-04 640s
+step   8300 loss 0.7466 lr 1.08e-04 647s
+step   8400 loss 0.7419 lr 1.03e-04 654s
+step   8500 loss 0.7275 lr 9.78e-05 662s
+step   8600 loss 0.7454 lr 9.27e-05 669s
+step   8700 loss 0.7227 lr 8.76e-05 676s
+step   8800 loss 0.7393 lr 8.27e-05 684s
+step   8900 loss 0.7204 lr 7.79e-05 691s
+step   9000 loss 0.7170 lr 7.32e-05 698s
+  [val] step 9000 WER 0.2906 CER 0.0911
+step   9100 loss 0.7211 lr 6.87e-05 710s
+step   9200 loss 0.7279 lr 6.42e-05 717s
+step   9300 loss 0.7043 lr 5.99e-05 724s
+step   9400 loss 0.7355 lr 5.57e-05 732s
+step   9500 loss 0.7363 lr 5.17e-05 739s
+step   9600 loss 0.7197 lr 4.77e-05 746s
+step   9700 loss 0.7299 lr 4.40e-05 754s
+step   9800 loss 0.7204 lr 4.03e-05 761s
+step   9900 loss 0.7202 lr 3.68e-05 768s
+step  10000 loss 0.7052 lr 3.35e-05 776s
+  [val] step 10000 WER 0.2790 CER 0.0851
+step  10100 loss 0.7141 lr 3.03e-05 788s
+step  10200 loss 0.7102 lr 2.72e-05 796s
+step  10300 loss 0.7141 lr 2.44e-05 804s
+step  10400 loss 0.6960 lr 2.16e-05 812s
+step  10500 loss 0.7156 lr 1.90e-05 819s
+step  10600 loss 0.7157 lr 1.66e-05 826s
+step  10700 loss 0.7062 lr 1.43e-05 834s
+step  10800 loss 0.7005 lr 1.22e-05 841s
+step  10900 loss 0.7293 lr 1.03e-05 848s
+step  11000 loss 0.7142 lr 8.52e-06 856s
+  [val] step 11000 WER 0.2775 CER 0.0835
+step  11100 loss 0.7109 lr 6.91e-06 868s
+step  11200 loss 0.7095 lr 5.46e-06 875s
+step  11300 loss 0.7159 lr 4.19e-06 882s
+step  11400 loss 0.7209 lr 3.08e-06 890s
+step  11500 loss 0.7116 lr 2.14e-06 897s
+step  11600 loss 0.6978 lr 1.37e-06 904s
+step  11700 loss 0.7075 lr 7.71e-07 911s
+step  11800 loss 0.7178 lr 3.43e-07 919s
+step  11900 loss 0.7059 lr 8.57e-08 926s
+step  12000 loss 0.7077 lr 0.00e+00 933s
+  [val] step 12000 WER 0.2727 CER 0.0825
+saved models/E4.pt (best val CER 0.0825)
+>> scripts/train.py --exp E5 --steps 12000 --batch 256
+C:\Users\slava\VocaRead\.venv\Lib\site-packages\torch\nn\modules\transformer.py:144: UserWarning: enable_nested_tensor 
+is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = TransformerEncoder(
+E5: Larger Transformer, mixed-noise data | 16.68M params | device=cuda
+step    100 loss 3.0007 lr 8.08e-05 18s
+step    200 loss 2.7247 lr 1.61e-04 35s
+step    300 loss 2.5738 lr 2.40e-04 52s
+step    400 loss 2.5035 lr 3.20e-04 69s
+step    500 loss 2.4054 lr 3.98e-04 86s
+step    600 loss 2.3200 lr 3.98e-04 103s
+step    700 loss 2.2455 lr 3.97e-04 119s
+step    800 loss 2.1468 lr 3.96e-04 136s
+step    900 loss 2.0251 lr 3.94e-04 153s
+step   1000 loss 1.8559 lr 3.93e-04 170s
+  [val] step 1000 WER 1.1249 CER 0.6812
+step   1100 loss 1.7889 lr 3.92e-04 235s
+step   1200 loss 1.7097 lr 3.90e-04 258s
+step   1300 loss 1.6715 lr 3.89e-04 280s
+step   1400 loss 1.5901 lr 3.87e-04 304s
+step   1500 loss 1.4918 lr 3.85e-04 326s
+step   1600 loss 1.4508 lr 3.83e-04 349s
+step   1700 loss 1.4278 lr 3.81e-04 371s
+step   1800 loss 1.3680 lr 3.78e-04 394s
+step   1900 loss 1.3606 lr 3.76e-04 416s
+step   2000 loss 1.2923 lr 3.73e-04 439s
+  [val] step 2000 WER 0.8085 CER 0.4354
+step   2100 loss 1.2527 lr 3.71e-04 481s
+step   2200 loss 1.2033 lr 3.68e-04 504s
+step   2300 loss 1.1754 lr 3.65e-04 527s
+step   2400 loss 1.1926 lr 3.62e-04 549s
+step   2500 loss 1.1688 lr 3.59e-04 586s
+step   2600 loss 1.1256 lr 3.55e-04 630s
+step   2700 loss 1.0733 lr 3.52e-04 675s
+step   2800 loss 1.0969 lr 3.49e-04 719s
+step   2900 loss 1.0452 lr 3.45e-04 762s
+step   3000 loss 1.0061 lr 3.41e-04 807s
+  [val] step 3000 WER 0.6219 CER 0.2923
+step   3100 loss 0.9973 lr 3.38e-04 865s
+step   3200 loss 0.9570 lr 3.34e-04 909s
+step   3300 loss 1.0053 lr 3.30e-04 953s
+step   3400 loss 0.9565 lr 3.26e-04 998s
+step   3500 loss 0.9537 lr 3.22e-04 1042s
+step   3600 loss 0.9256 lr 3.18e-04 1086s
+step   3700 loss 0.9073 lr 3.13e-04 1130s
+step   3800 loss 0.8967 lr 3.09e-04 1175s
+step   3900 loss 0.8902 lr 3.04e-04 1220s
+step   4000 loss 0.8868 lr 3.00e-04 1264s
+  [val] step 4000 WER 0.4524 CER 0.1854
+step   4100 loss 0.8715 lr 2.95e-04 1328s
+step   4200 loss 0.8335 lr 2.91e-04 1372s
+step   4300 loss 0.8525 lr 2.86e-04 1417s
+step   4400 loss 0.8094 lr 2.81e-04 1461s
+step   4500 loss 0.7905 lr 2.77e-04 1506s
+step   4600 loss 0.8211 lr 2.72e-04 1551s
+step   4700 loss 0.7943 lr 2.67e-04 1595s
+step   4800 loss 0.7867 lr 2.62e-04 1639s
+step   4900 loss 0.7757 lr 2.57e-04 1684s
+step   5000 loss 0.7767 lr 2.52e-04 1728s
+  [val] step 5000 WER 0.3657 CER 0.1365
+step   5100 loss 0.7498 lr 2.47e-04 1784s
+step   5200 loss 0.7685 lr 2.42e-04 1829s
+step   5300 loss 0.7433 lr 2.36e-04 1873s
+step   5400 loss 0.7484 lr 2.31e-04 1917s
+step   5500 loss 0.7442 lr 2.26e-04 1964s
+step   5600 loss 0.7205 lr 2.21e-04 2009s
+step   5700 loss 0.7391 lr 2.16e-04 2053s
+step   5800 loss 0.7116 lr 2.10e-04 2096s
+step   5900 loss 0.7205 lr 2.05e-04 2141s
+step   6000 loss 0.6944 lr 2.00e-04 2186s
+  [val] step 6000 WER 0.2992 CER 0.1029
+step   6100 loss 0.6992 lr 1.95e-04 2264s
+step   6200 loss 0.7179 lr 1.90e-04 2310s
+step   6300 loss 0.7077 lr 1.84e-04 2358s
+step   6400 loss 0.7023 lr 1.79e-04 2404s
+step   6500 loss 0.6933 lr 1.74e-04 2451s
+step   6600 loss 0.6791 lr 1.69e-04 2498s
+step   6700 loss 0.6951 lr 1.64e-04 2544s
+step   6800 loss 0.6825 lr 1.58e-04 2590s
+step   6900 loss 0.6832 lr 1.53e-04 2636s
+step   7000 loss 0.6746 lr 1.48e-04 2683s
+  [val] step 7000 WER 0.2578 CER 0.0838
+step   7100 loss 0.6798 lr 1.43e-04 2745s
+step   7200 loss 0.6763 lr 1.38e-04 2791s
+step   7300 loss 0.6743 lr 1.33e-04 2838s
+step   7400 loss 0.6653 lr 1.28e-04 2884s
+step   7500 loss 0.6597 lr 1.23e-04 2931s
+step   7600 loss 0.6624 lr 1.19e-04 2976s
+step   7700 loss 0.6697 lr 1.14e-04 3023s
+step   7800 loss 0.6613 lr 1.09e-04 3069s
+step   7900 loss 0.6373 lr 1.05e-04 3115s
+step   8000 loss 0.6504 lr 1.00e-04 3159s
+  [val] step 8000 WER 0.2405 CER 0.0746
+step   8100 loss 0.6616 lr 9.55e-05 3229s
+step   8200 loss 0.6425 lr 9.11e-05 3274s
+step   8300 loss 0.6482 lr 8.67e-05 3318s
+step   8400 loss 0.6431 lr 8.24e-05 3361s
+step   8500 loss 0.6332 lr 7.82e-05 3404s
+step   8600 loss 0.6504 lr 7.41e-05 3447s
+step   8700 loss 0.6388 lr 7.01e-05 3492s
+step   8800 loss 0.6480 lr 6.62e-05 3536s
+step   8900 loss 0.6323 lr 6.23e-05 3579s
+step   9000 loss 0.6278 lr 5.86e-05 3624s
+  [val] step 9000 WER 0.2265 CER 0.0685
+step   9100 loss 0.6342 lr 5.49e-05 3680s
+step   9200 loss 0.6378 lr 5.14e-05 3728s
+step   9300 loss 0.6239 lr 4.79e-05 3776s
+step   9400 loss 0.6490 lr 4.46e-05 3823s
+step   9500 loss 0.6443 lr 4.13e-05 3869s
+step   9600 loss 0.6250 lr 3.82e-05 3914s
+step   9700 loss 0.6309 lr 3.52e-05 3961s
+step   9800 loss 0.6346 lr 3.23e-05 4008s
+step   9900 loss 0.6263 lr 2.95e-05 4052s
+step  10000 loss 0.6151 lr 2.68e-05 4096s
+  [val] step 10000 WER 0.2129 CER 0.0637
+step  10100 loss 0.6231 lr 2.42e-05 4152s
+step  10200 loss 0.6267 lr 2.18e-05 4198s
+step  10300 loss 0.6308 lr 1.95e-05 4244s
+step  10400 loss 0.6065 lr 1.73e-05 4295s
+step  10500 loss 0.6329 lr 1.52e-05 4347s
+step  10600 loss 0.6260 lr 1.33e-05 4391s
+step  10700 loss 0.6139 lr 1.15e-05 4436s
+step  10800 loss 0.6170 lr 9.79e-06 4479s
+step  10900 loss 0.6374 lr 8.24e-06 4523s
+step  11000 loss 0.6224 lr 6.81e-06 4567s
+  [val] step 11000 WER 0.2125 CER 0.0626
+step  11100 loss 0.6254 lr 5.53e-06 4622s
+step  11200 loss 0.6247 lr 4.37e-06 4671s
+step  11300 loss 0.6337 lr 3.35e-06 4718s
+step  11400 loss 0.6303 lr 2.46e-06 4763s
+step  11500 loss 0.6301 lr 1.71e-06 4806s
+step  11600 loss 0.6181 lr 1.10e-06 4851s
+step  11700 loss 0.6187 lr 6.17e-07 4895s
+step  11800 loss 0.6269 lr 2.74e-07 4938s
+step  11900 loss 0.6231 lr 6.85e-08 4981s
+step  12000 loss 0.6236 lr 0.00e+00 5024s
+  [val] step 12000 WER 0.2101 CER 0.0626
+saved models/E5.pt (best val CER 0.0626)
+>> scripts/evaluate.py
+E0  WER 0.4632 CER 0.1207 | light: WER 0.2066 | No correction (raw noisy OCR text)
+E1  WER 0.3578 CER 0.1098 | light: WER 0.1610 | Dictionary spell-checker baseline
+E2  WER 0.1015 CER 0.0286 | light: WER 0.0449 | BiGRU + attention seq2seq
+C:\Users\slava\VocaRead\.venv\Lib\site-packages\torch\nn\modules\transformer.py:144: UserWarning: enable_nested_tensor 
+is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = TransformerEncoder(
+E3  WER 0.3343 CER 0.0996 | light: WER 0.1561 | Transformer, light-noise data
+C:\Users\slava\VocaRead\.venv\Lib\site-packages\torch\nn\modules\transformer.py:144: UserWarning: enable_nested_tensor 
+is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = TransformerEncoder(
+E4  WER 0.2951 CER 0.0903 | light: WER 0.1584 | Transformer, mixed-noise data
+E5  WER 0.2332 CER 0.0697 | light: WER 0.1150 | Larger Transformer, mixed-noise data
+best = E2; wrote results/results.json, results.md, examples.md
+| ID | Experiment | Test WER (mixed) | Test CER (mixed) | WER (light) | CER (light) |
+|---|---|---|---|---|---|
+| E0 | No correction (raw noisy OCR text) | 46.32% | 12.07% | 20.66% | 4.41% |
+| E1 | Dictionary spell-checker baseline | 35.78% | 10.98% | 16.10% | 4.20% |
+| E2 | BiGRU + attention seq2seq **(best)** | 10.15% | 2.86% | 4.49% | 1.10% |
+| E3 | Transformer, light-noise data | 33.43% | 9.96% | 15.61% | 4.14% |
+| E4 | Transformer, mixed-noise data | 29.51% | 9.03% | 15.84% | 4.51% |
+| E5 | Larger Transformer, mixed-noise data | 23.32% | 6.97% | 11.50% | 3.08% |
+

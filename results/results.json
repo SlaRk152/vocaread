@@ -1,0 +1,108 @@
+{
+  "experiments": [
+    {
+      "id": "E0",
+      "name": "No correction (raw noisy OCR text)",
+      "description": "Noisy input passed through unchanged; lower bound on usefulness.",
+      "params": "-",
+      "wer": 0.4632,
+      "cer": 0.1207,
+      "wer_light": 0.2066,
+      "cer_light": 0.0441,
+      "infer_ms_per_line": 0.0
+    },
+    {
+      "id": "E1",
+      "name": "Dictionary spell-checker baseline",
+      "description": "Norvig-style edit-distance (<=2) correction against the training-text vocabulary.",
+      "params": "vocab=25818 words, max edit distance 2",
+      "wer": 0.3578,
+      "cer": 0.1098,
+      "wer_light": 0.161,
+      "cer_light": 0.042,
+      "infer_ms_per_line": 39.27
+    },
+    {
+      "id": "E2",
+      "name": "BiGRU + attention seq2seq",
+      "description": "Char-level 2-layer BiGRU encoder, 2-layer GRU decoder, Luong attention.",
+      "params": "gru {'emb': 128, 'hid': 256, 'layers': 2, 'dropout': 0.1}, 5.45M params, train noise=mixed (0.02, 0.12)",
+      "wer": 0.1015,
+      "cer": 0.0286,
+      "wer_light": 0.0449,
+      "cer_light": 0.011,
+      "infer_ms_per_line": 0.71,
+      "steps": 12000,
+      "batch": 256,
+      "train_time_s": 957,
+      "hardware": "NVIDIA GeForce RTX 5070 Laptop GPU"
+    },
+    {
+      "id": "E3",
+      "name": "Transformer, light-noise data",
+      "description": "Small char-level Transformer trained only on light noise (1-4% char errors).",
+      "params": "transformer {'d_model': 256, 'nhead': 4, 'num_enc': 3, 'num_dec': 3, 'ff': 1024, 'dropout': 0.1}, 5.61M params, train noise=light (0.01, 0.04)",
+      "wer": 0.3343,
+      "cer": 0.0996,
+      "wer_light": 0.1561,
+      "cer_light": 0.0414,
+      "infer_ms_per_line": 4.41,
+      "steps": 12000,
+      "batch": 256,
+      "train_time_s": 931,
+      "hardware": "NVIDIA GeForce RTX 5070 Laptop GPU"
+    },
+    {
+      "id": "E4",
+      "name": "Transformer, mixed-noise data",
+      "description": "Same Transformer trained on mixed noise (2-12% char errors).",
+      "params": "transformer {'d_model': 256, 'nhead': 4, 'num_enc': 3, 'num_dec': 3, 'ff': 1024, 'dropout': 0.1}, 5.61M params, train noise=mixed (0.02, 0.12)",
+      "wer": 0.2951,
+      "cer": 0.0903,
+      "wer_light": 0.1584,
+      "cer_light": 0.0451,
+      "infer_ms_per_line": 4.6,
+      "steps": 12000,
+      "batch": 256,
+      "train_time_s": 937,
+      "hardware": "NVIDIA GeForce RTX 5070 Laptop GPU"
+    },
+    {
+      "id": "E5",
+      "name": "Larger Transformer, mixed-noise data",
+      "description": "Wider/deeper Transformer (d=384, 4+4 layers) on mixed noise.",
+      "params": "transformer {'d_model': 384, 'nhead': 6, 'num_enc': 4, 'num_dec': 4, 'ff': 1536, 'dropout': 0.1}, 16.68M params, train noise=mixed (0.02, 0.12)",
+      "wer": 0.2332,
+      "cer": 0.0697,
+      "wer_light": 0.115,
+      "cer_light": 0.0308,
+      "infer_ms_per_line": 10.26,
+      "steps": 12000,
+      "batch": 256,
+      "train_time_s": 5033,
+      "hardware": "NVIDIA GeForce RTX 5070 Laptop GPU"
+    }
+  ],
+  "best": "E2",
+  "dataset": {
+    "source": "11 public-domain English prose books from Project Gutenberg (NLTK gutenberg corpus: Austen, Carroll, Chesterton, Edgeworth, Melville, Bryant, Burgess); test = held-out book chesterton-thursday.txt",
+    "train": 88497,
+    "val": 2737,
+    "test": 3000,
+    "unit": "word-aligned text segments of <= 72 characters",
+    "noise": "synthetic OCR corruption: visual char confusions (l/1/I, O/0, e/c, S/5...), multi-char confusions (rn<->m, cl<->d, vv<->w, li<->h), deletions, spurious specks (. , ' `), lost spaces (merged words), extra spaces (split words), case errors. Per-char error rate sampled per example: light 1-4%, mixed 2-12%. Training noise is regenerated every batch; val/test noise fixed by seed. Test reported on mixed noise; *_light columns = light noise."
+  },
+  "model": {
+    "arch": "gru",
+    "details": "gru {'emb': 128, 'hid': 256, 'layers': 2, 'dropout': 0.1}, 5.45M params, train noise=mixed (0.02, 0.12)"
+  },
+  "training": {
+    "optimizer": "AdamW lr=0.001 warmup=500 cosine, wd=0.01, label_smoothing=0.05",
+    "steps": 12000,
+    "batch": 256,
+    "hardware": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "train_time_s": 957,
+    "loss": "token cross-entropy, teacher forcing; greedy decoding at inference",
+    "selection": "checkpoint with lowest validation CER"
+  }
+}
