@@ -1,0 +1,11 @@
+# PyTorch: on an RTX 50xx (Blackwell) GPU install the CUDA 12.8 build first:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch>=2.7
+numpy
+python-telegram-bot>=21
+gTTS>=2.5
+pytesseract>=0.3.10
+Pillow>=10
+edge-tts>=7.0
+deep-translator>=1.11
+requests
