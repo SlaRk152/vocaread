@@ -1,0 +1,7 @@
+{
+  "train": 66432,
+  "val": 1355,
+  "test": 3000,
+  "test_book": "lermontov_geroi.txt",
+  "train_source": "94 works of A. P. Chekhov (lib.ru)"
+}

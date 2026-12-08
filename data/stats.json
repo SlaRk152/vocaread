@@ -1,0 +1,6 @@
+{
+  "train": 88497,
+  "val": 2737,
+  "test": 3000,
+  "test_book": "chesterton-thursday.txt"
+}
