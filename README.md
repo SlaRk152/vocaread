@@ -179,3 +179,43 @@ results/       experiment table and logs
 | Arzumanyants Vyacheslav | Telegram bot and deployment | `bot/bot.py`, `requirements.txt`, `.gitignore`, `README.md`, `models/best.pt` |
 
 The team worked together on one laptop (the only machine with an NVIDIA GPU). Each member committed their own part from their own GitHub account. AI assistance (Claude) was used for writing code and documentation. Every member reviewed and is able to explain their part.
+
+## References
+
+**Methods and models**
+
+1. Sutskever, I., Vinyals, O., Le, Q. V. (2014). Sequence to Sequence Learning with Neural Networks. Advances in Neural Information Processing Systems (NeurIPS) 27.
+2. Cho, K., van Merriënboer, B., Gulcehre, C., Bahdanau, D., Bougares, F., Schwenk, H., Bengio, Y. (2014). Learning Phrase Representations using RNN Encoder-Decoder for Statistical Machine Translation. EMNLP 2014.
+3. Schuster, M., Paliwal, K. K. (1997). Bidirectional Recurrent Neural Networks. IEEE Transactions on Signal Processing, 45(11), 2673-2681.
+4. Bahdanau, D., Cho, K., Bengio, Y. (2015). Neural Machine Translation by Jointly Learning to Align and Translate. ICLR 2015.
+5. Luong, M.-T., Pham, H., Manning, C. D. (2015). Effective Approaches to Attention-based Neural Machine Translation. EMNLP 2015.
+6. Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, L., Polosukhin, I. (2017). Attention Is All You Need. NeurIPS 2017.
+7. Xiong, R. et al. (2020). On Layer Normalization in the Transformer Architecture. ICML 2020.
+8. Loshchilov, I., Hutter, F. (2019). Decoupled Weight Decay Regularization (AdamW). ICLR 2019.
+9. Loshchilov, I., Hutter, F. (2017). SGDR: Stochastic Gradient Descent with Warm Restarts (cosine schedule). ICLR 2017.
+10. Szegedy, C., Vanhoucke, V., Ioffe, S., Shlens, J., Wojna, Z. (2016). Rethinking the Inception Architecture for Computer Vision (label smoothing). CVPR 2016.
+
+**OCR post-correction and evaluation**
+
+11. Nguyen, T. T. H., Jatowt, A., Coustaty, M., Doucet, A. (2021). Survey of Post-OCR Processing Approaches. ACM Computing Surveys, 54(6), Article 124.
+12. Rigaud, C., Doucet, A., Coustaty, M., Moreux, J.-P. (2019). ICDAR 2019 Competition on Post-OCR Text Correction. ICDAR 2019.
+13. Hämäläinen, M., Hengchen, S. (2019). From the Paft to the Fiiture: a Fully Automatic NMT and Word Embeddings Method for OCR Post-Correction. RANLP 2019.
+14. Norvig, P. (2007). How to Write a Spelling Corrector. https://norvig.com/spell-correct.html (basis of our dictionary baseline E1).
+15. Levenshtein, V. I. (1966). Binary Codes Capable of Correcting Deletions, Insertions, and Reversals. Soviet Physics Doklady, 10(8), 707-710 (edit distance behind WER/CER).
+
+**Data sources (reused, public domain)**
+
+16. Project Gutenberg. https://www.gutenberg.org (English books, accessed via the NLTK gutenberg corpus).
+17. Bird, S., Klein, E., Loper, E. (2009). Natural Language Processing with Python. O'Reilly. NLTK: https://www.nltk.org
+18. Moshkov's Library (lib.ru). http://lib.ru (Russian texts: A. P. Chekhov, collected works; M. Yu. Lermontov, A Hero of Our Time).
+
+**Software and services (reused)**
+
+19. Smith, R. (2007). An Overview of the Tesseract OCR Engine. ICDAR 2007, 629-633. Tesseract: https://github.com/tesseract-ocr/tesseract
+20. pytesseract: https://github.com/madmaze/pytesseract
+21. Paszke, A. et al. (2019). PyTorch: An Imperative Style, High-Performance Deep Learning Library. NeurIPS 2019. https://pytorch.org
+22. python-telegram-bot: https://github.com/python-telegram-bot/python-telegram-bot
+23. edge-tts (Microsoft Edge neural text-to-speech voices): https://github.com/rany2/edge-tts
+24. gTTS (Google Text-to-Speech, fallback): https://github.com/pndurette/gTTS
+25. Google Translate: https://translate.google.com ; deep-translator: https://github.com/nidhaltn/deep-translator ; MyMemory: https://mymemory.translated.net
+26. Pillow (image preprocessing): https://python-pillow.org
