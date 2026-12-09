@@ -38,6 +38,7 @@ from telegram.ext import (Application, CallbackQueryHandler, CommandHandler, Con
 
 from vocaread.ocr import Pipeline, TesseractNotFoundError
 from vocaread.translate import detect_lang, translate
+from vocaread import effects as fx
 from vocaread.tts import (ACCENT_GROUPS, BASE_VOICES, load_catalog, prewarm_samples, sample_async,
                           synthesize_async, voice_info, voice_label, voices_in_group)
 
@@ -77,6 +78,7 @@ HELP = (
     "⭐ My voice: your favourite voice (set it in /voices)\n"
     "🎙 More voices: pick an accent, then a voice\n"
     "🌐 Translate: English ↔ Russian, then listen to the translation\n"
+    "✨ Effects: fun voices (Anime, Chipmunk, Giant, Robot, Echo hall, Old radio, Alien, Ghost)\n"
     "📄 Raw OCR: what Tesseract saw before our correction\n"
     "🐢 Slow / 🔁 Again: replay the last voice slowly / once more\n\n"
     "<b>Commands</b>\n"
@@ -181,6 +183,8 @@ def main_kb(ctx, key: str, item: dict) -> InlineKeyboardMarkup:
     target = "RU" if lang == "en" else "EN"
     rows.append([Btn("🎙 More voices", callback_data=f"mv:{key}"),
                  Btn(f"🌐 Translate → {target}", callback_data=f"tr:{key}")])
+    if fx.available():
+        rows.append([Btn("✨ Effects", callback_data=f"fx:{key}")])
     last = []
     if item.get("ocr") or item.get("raw", "").strip() != item["fixed"].strip():
         last.append(Btn("📄 Raw OCR" if item.get("ocr") else "📄 Original", callback_data=f"raw:{key}"))
@@ -214,6 +218,30 @@ def voices_kb(lang: str, group: str, key: str) -> InlineKeyboardMarkup:
     else:
         rows.append([nav[1]])
     return InlineKeyboardMarkup(rows)
+
+
+def effects_kb(key: str) -> InlineKeyboardMarkup:
+    names = list(fx.EFFECTS)
+    rows = [[Btn(fx.EFFECTS[n][0], callback_data=f"fe:{n}:{key}") for n in names[i:i + 2]]
+            for i in range(0, len(names), 2)]
+    rows.append([Btn("✖️ Close", callback_data=f"bk:{key}")])
+    return InlineKeyboardMarkup(rows)
+
+
+ANIME_VOICE = {"en": "en-US-AnaNeural", "ru": "ru-RU-SvetlanaNeural"}
+
+
+async def speak_effect(ctx, chat_id, item: dict, effect: str, reply_to=None):
+    label, gender, _ = fx.EFFECTS[effect]
+    lang = item["lang"]
+    voice = (ANIME_VOICE[lang] if effect == "anime" and voice_info(ANIME_VOICE[lang])
+             else BASE_VOICES[lang][gender])
+    await ctx.bot.send_chat_action(chat_id, ChatAction.UPLOAD_VOICE)
+    audio = await synthesize_async(item["fixed"], voice, lang, False)
+    audio = await asyncio.to_thread(fx.apply, audio, effect)
+    await ctx.bot.send_audio(chat_id, audio=io.BytesIO(audio), filename=f"vocaread_{effect}.mp3",
+                             title=f"VocaRead · {label}", performer="VocaRead effects",
+                             reply_to_message_id=reply_to)
 
 
 def catalog_root_kb() -> InlineKeyboardMarkup:
@@ -491,6 +519,20 @@ async def on_button(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
     elif action == "ac":                                 # ac:<lang>:<group>:<key>
         await q.answer()
         await edit_kb(q, voices_kb(parts[1], parts[2], key))
+    elif action == "fx":                                 # effects menu
+        await q.answer("✨ Pick an effect")
+        await edit_kb(q, effects_kb(key))
+    elif action == "fe":                                 # fe:<effect>:<key>
+        if parts[1] not in fx.EFFECTS:
+            await q.answer()
+            return
+        await q.answer(f"{fx.EFFECTS[parts[1]][0]}…")
+        try:
+            await speak_effect(ctx, chat_id, item, parts[1], reply_to=mid)
+        except Exception as e:
+            log.error("effect %s failed: %r", parts[1], e)
+            await ctx.bot.send_message(chat_id, "⚠️ This effect failed, please try another one.",
+                                       reply_to_message_id=mid)
     elif action == "bk":
         await q.answer()
         await edit_kb(q, main_kb(ctx, key, item))

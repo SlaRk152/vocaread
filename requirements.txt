@@ -9,3 +9,4 @@ Pillow>=10
 edge-tts>=7.0
 deep-translator>=1.11
 requests
+imageio-ffmpeg>=0.5
